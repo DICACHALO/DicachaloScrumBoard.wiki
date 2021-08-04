@@ -11,3 +11,4 @@
 `npm init`
 
 Posteriormente va ha solicitar unas configuraciones iniciales que pueden quedar de la siguiente manera:
+![Configuración npm init](https://drive.google.com/file/d/1Ofp5z4cA-9wpTbm3Ps19NJ0BO85JnQMM/view?usp=sharing)
