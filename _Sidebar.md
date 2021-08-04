@@ -1,1 +1,1 @@
-![ExpressJS](/uploads/GENERAL/2014/NOTAS/files/Express/maxresdefault.jpg)
+![ExpressJS](http://www.zeatraining.com/uploads/GENERAL/2014/NOTAS/files/Express/maxresdefault.jpg)
