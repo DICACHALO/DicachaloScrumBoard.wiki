@@ -1,3 +1,3 @@
 Welcome to the DicachaloScrumBoard wiki!
 
-Proyecto MEAN STACK
+Project MEAN STACK
